@@ -1,0 +1,6 @@
+[
+  {"left":"side_hair_r","right":"rear_cap","anchor":"side_hair_r","x":320,"y":383.72},
+  {"left":"rear_cap","right":"side_hair_l","anchor":"side_hair_l","x":719,"y":383.72},
+  {"left":"rear_cap","right":"tie_root","anchor":"tie_root","x":734,"y":301.184},
+  {"left":"tie_root","right":"back hair","anchor":"tie_root","x":734,"y":301.184}
+]

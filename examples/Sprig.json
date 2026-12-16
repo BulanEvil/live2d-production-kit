@@ -1,0 +1,35 @@
+{
+  "id": "Sprig",
+  "canvas": [960, 1200],
+  "vectorFixture": "Sprig.svg",
+  "anchors": {
+    "eyeScreenLeft": [377, 447],
+    "eyeScreenRight": [583, 447],
+    "nose": [479, 501],
+    "lip": [480, 562],
+    "chin": [480, 641],
+    "crown": [480, 106],
+    "collar": [480, 743]
+  },
+  "yawKeys": [0, 12.5, 20.833333, 30],
+  "pitchKeys": [0, 15, 30],
+  "depth": {"face": 0.22, "orbit": 0.58, "nose": 0.72, "lip": 0.56, "rear": -0.31, "hair": 0.47},
+  "mounts": [
+    {"id":"Cheek","mesh":"face","field":"face","grid":[8,6]},
+    {"id":"Throat","mesh":"neck","field":"neck","grid":[3,6]},
+    {"id":"Eyes","deformer":"DeformEyes","from":["eyewhite-l","eyewhite-r","irides-l","irides-r","eyelash-l","eyelash-r"],"field":"orbit","grid":[10,3]},
+    {"id":"Brows","deformer":"DeformBrows","from":["eyebrow-l","eyebrow-r"],"field":"orbit","grid":[8,2]},
+    {"id":"Nose","deformer":"DeformNoseShapeBoth","from":["nose"],"field":"nose","grid":[2,2]},
+    {"id":"Lips","deformer":"DeformMouthShapeBoth","from":["mouth","lip_closed"],"field":"lip","grid":[4,3]},
+    {"id":"Rear","mesh":"back hair","field":"rear","grid":[4,5]},
+    {"id":"Fringe","mesh":"front hair","field":"hair","grid":[6,4]},
+    {"id":"BangA","mesh":"bang_r","field":"hair","grid":[4,3]},
+    {"id":"BangB","mesh":"bang_c","field":"hair","grid":[4,3]},
+    {"id":"BangC","mesh":"bang_l","field":"hair","grid":[4,3]},
+    {"id":"LockA","mesh":"side_hair_l","field":"side","grid":[3,5]},
+    {"id":"LockB","mesh":"side_hair_r","field":"side","grid":[3,5]},
+    {"id":"EarA","mesh":"ear-l","field":"ear","grid":[3,3]},
+    {"id":"EarB","mesh":"ear-r","field":"ear","grid":[3,3]},
+    {"id":"Buds","mesh":"ornament","field":"pin","grid":[3,3]}
+  ]
+}

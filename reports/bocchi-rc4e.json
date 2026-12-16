@@ -1,0 +1,199 @@
+{
+  "case": "bocchi-rc4e",
+  "inputs": "owner-held locked Project",
+  "date": "2026-12-16",
+  "static": {
+    "mae": 7.817694820060438,
+    "threshold": 8,
+    "empty": [],
+    "debris": 0,
+    "editing_layers": 57,
+    "binding_layers": 56,
+    "edit_only": [
+      "o_mouth"
+    ]
+  },
+  "readback": {
+    "passed": true,
+    "objects": 256,
+    "parameters": 45,
+    "bindings": 265,
+    "differences": {
+      "parameters": [],
+      "axes": [],
+      "objects": [],
+      "project_unbound": [],
+      "project_undeclared": [],
+      "cmo3_unbound": [],
+      "cmo3_undeclared": [],
+      "reference_axes": [],
+      "reference_parameters": []
+    },
+    "scope": "PSD2Live import, parameter ranges and keys at four decimals only"
+  },
+  "type": "owner-supplied stress generator with native range adaptation",
+  "probe": {
+    "moc_sha256": "f15a02228942d5ac18b9fe3a9cc1804215cb9479e50db1a2531a4728f90e1004",
+    "parameters": 45,
+    "drawables": 64,
+    "counts": {
+      "key35": 35,
+      "native65": 65,
+      "interpolated171": 171,
+      "oral120": 120,
+      "sweep240": 240,
+      "vowels175": 175,
+      "contact245": 245,
+      "lids385": 385,
+      "winks140": 140,
+      "expressionBlend": 153,
+      "tracking": 378,
+      "trackingClosed": 42,
+      "stress1680": 1680
+    },
+    "passed": false,
+    "problems": {
+      "flip / mouth / 上唇描边": 762,
+      "flip / mouth / 下唇描边": 762,
+      "no response / ParamCheekPuff": 1
+    },
+    "exposure": {
+      "ArtMeshMouth_lip_0": {
+        "part": "mouth / 上唇描边",
+        "usedAsMask": false,
+        "nonzero": 0,
+        "zero": 762,
+        "maxAlpha": 0,
+        "byStage": {
+          "oral120": 70,
+          "vowels175": 175,
+          "expressionBlend": 63,
+          "tracking": 18,
+          "stress1680": 436
+        }
+      },
+      "ArtMeshMouth_lip_1": {
+        "part": "mouth / 下唇描边",
+        "usedAsMask": false,
+        "nonzero": 0,
+        "zero": 762,
+        "maxAlpha": 0,
+        "byStage": {
+          "oral120": 70,
+          "vowels175": 175,
+          "expressionBlend": 63,
+          "tracking": 18,
+          "stress1680": 436
+        }
+      }
+    },
+    "unknown": [],
+    "blinkOverrides": [
+      {
+        "name": "惊讶",
+        "amount": 0.25
+      },
+      {
+        "name": "惊讶",
+        "amount": 0.6
+      },
+      {
+        "name": "惊讶",
+        "amount": 1
+      }
+    ],
+    "physics": true,
+    "touches": {
+      "uniqueFrames": 4,
+      "byOutput": {
+        "ParamFringeLift": [
+          785,
+          786,
+          787,
+          788
+        ],
+        "ParamTuftLift": [
+          786,
+          787,
+          788
+        ]
+      }
+    },
+    "seamStats": [],
+    "scripts": {
+      "probe.js": "1e28eabbbda1403e949f67c471eceeee9ba6083beb602337261b9cd1dd397665",
+      "motion.js": "7ea2b3bde82257fe44373bf6f29aab3f4b0f968be5e1a4254c84df7bb932471d",
+      "runtime.js": "66b3ccc3f666ece543aef38c2dc1b31e501257590eec2950a8453be473a072c9",
+      "sampler.html": "be456da3ce1e2be27fd846ed459d400d1a55dfa08f91087399657596984b6c2d"
+    },
+    "warmup_steps": 120,
+    "replay": {
+      "frames": [
+        0,
+        1,
+        179,
+        180,
+        181,
+        419,
+        420,
+        421,
+        784,
+        785,
+        786,
+        787,
+        788,
+        789,
+        1079,
+        1080,
+        1081,
+        1558,
+        1559,
+        1560,
+        1618,
+        1619,
+        1620,
+        1678,
+        1679
+      ],
+      "max_output_delta": 0.0
+    },
+    "scope": "Core geometry and parameter checks. Blink overrides and touches require separate review.",
+    "drive_input_sha256": "94774870846652af9a6f0fd6266fc097ccd18ac2b271398e0a0b046e6c6d21a7"
+  },
+  "samples": 3829,
+  "untested": [
+    "official editor reopen",
+    "CAN3",
+    "physical camera",
+    "phone device",
+    "another host"
+  ],
+  "rebuild": {
+    "method": "recreated PSD",
+    "inputs": 63,
+    "layers": {
+      "missing": [],
+      "unexpected": [],
+      "changed": [],
+      "matched": 5
+    },
+    "runtime": {
+      "missing": [],
+      "unexpected": [],
+      "changed": [
+        "Bocchi.can3",
+        "Bocchi.cmo3"
+      ],
+      "matched": 28
+    },
+    "psd_pass": true,
+    "runtime_identical": false
+  },
+  "cheek": [
+    {
+      "px": 0.00023338965685092762,
+      "alpha": 0,
+      "context": {}
+    }
+  ]
+}

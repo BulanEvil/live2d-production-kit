@@ -1,0 +1,110 @@
+{
+  "case": "Sprig",
+  "inputs": "original SVG",
+  "date": "2026-12-16",
+  "static": {
+    "mae": 0.0019771412037037036,
+    "threshold": 8,
+    "empty": [],
+    "debris": 0,
+    "editing_layers": 29,
+    "binding_layers": 28,
+    "edit_only": [
+      "o_mouth"
+    ]
+  },
+  "readback": {
+    "passed": true,
+    "objects": 124,
+    "parameters": 36,
+    "bindings": 156,
+    "differences": {
+      "parameters": [],
+      "axes": [],
+      "objects": [],
+      "project_unbound": [],
+      "project_undeclared": [],
+      "cmo3_unbound": [],
+      "cmo3_undeclared": []
+    },
+    "scope": "PSD2Live import, parameter ranges and keys at four decimals only"
+  },
+  "type": "standard 28s",
+  "probe": {
+    "moc_sha256": "f9abda3a6b5c5ec716bdbff4eeb8a99467f1c3d1e039403a1b86e32985954c07",
+    "parameters": 36,
+    "drawables": 33,
+    "counts": {
+      "key35": 35,
+      "native65": 65,
+      "extended65": 65,
+      "interpolated171": 171,
+      "oral120": 120,
+      "sweep240": 240,
+      "vowels175": 175,
+      "contact245": 245,
+      "lids385": 385,
+      "winks140": 140,
+      "expressionBlend": 153,
+      "tracking": 378,
+      "trackingClosed": 42,
+      "stress1680": 1680
+    },
+    "passed": true,
+    "problems": {},
+    "exposure": {},
+    "unknown": [],
+    "blinkOverrides": [],
+    "physics": true,
+    "touches": {
+      "uniqueFrames": 0,
+      "byOutput": {}
+    },
+    "seamStats": [],
+    "scripts": {
+      "probe.js": "1e28eabbbda1403e949f67c471eceeee9ba6083beb602337261b9cd1dd397665",
+      "motion.js": "7ea2b3bde82257fe44373bf6f29aab3f4b0f968be5e1a4254c84df7bb932471d",
+      "runtime.js": "66b3ccc3f666ece543aef38c2dc1b31e501257590eec2950a8453be473a072c9",
+      "sampler.html": "be456da3ce1e2be27fd846ed459d400d1a55dfa08f91087399657596984b6c2d"
+    },
+    "warmup_steps": 240,
+    "replay": {
+      "frames": [
+        0,
+        1,
+        179,
+        180,
+        181,
+        419,
+        420,
+        421,
+        1079,
+        1080,
+        1081,
+        1558,
+        1559,
+        1560,
+        1618,
+        1619,
+        1620,
+        1678,
+        1679
+      ],
+      "max_output_delta": 0.0
+    },
+    "scope": "Core geometry and parameter checks. Blink overrides and touches require separate review."
+  },
+  "samples": 3894,
+  "untested": [
+    "official editor reopen",
+    "CAN3",
+    "physical camera",
+    "phone device",
+    "another host"
+  ],
+  "gallery_sha256": {
+    "Sprig-Blink.png": "75aa750350ce55177eec7977e17963cc54e316fb18218deb6c331d4371907274",
+    "Sprig-Mouth.png": "7f6ad0ca54d304a1ead03da946184ad480c937269e69cb6669f6006971831b10",
+    "Sprig-Nine.png": "f32981985075dc132080196934b9385757e4fb794eac74da516d49dc4418748b"
+  }
+}

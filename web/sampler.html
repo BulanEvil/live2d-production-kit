@@ -1,0 +1,98 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Native mesh inspection</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src blob: data:; script-src 'self' 'unsafe-eval' 'unsafe-inline'; style-src 'unsafe-inline'; connect-src blob: data:; worker-src blob:">
+<body style="margin:0"><canvas id="rig"></canvas>
+<script src="core.js"></script><script src="pixi.js"></script><script src="adapter.js"></script>
+<script src="models.js"></script><script src="motion.js"></script><script src="runtime.js"></script><script src="probe.js"></script>
+<script>
+(async()=>{
+  const film=location.hash==='#film';
+  const stage=await Stage.create(document.querySelector('#rig'),Models[0],film?1600:800);
+  const out=document.createElement('canvas'), pen=out.getContext('2d');
+  const matte=(width,height)=>{
+    out.width=width;out.height=height;
+    const g=pen.createLinearGradient(0,0,width,height);
+    g.addColorStop(0,'#fbede3');g.addColorStop(.53,'#f9f8ef');g.addColorStop(1,'#d7eaee');
+    pen.fillStyle=g;pen.fillRect(0,0,width,height);
+  };
+  window.sheet=(mode,full)=>{
+    const xs=full?[-36,-25,-15,0,15,25,36]:[-25,0,25],ys=full?[18,9,0,-9,-18]:[18,0,-18];
+    const side=full?300:440;
+    matte(side*xs.length,side*ys.length);
+    stage.camera('turn');
+    for(const [r,y] of ys.entries())for(const [c,x] of xs.entries()){
+      stage.setPose(StudioMotion.pose({x,y},stage.profile,false));
+      stage.draw(mode);pen.drawImage(stage.canvas,side*c,side*r,side,side);
+      pen.font='bold 13px monospace';pen.fillStyle='#1b4054';pen.fillText(x+' / '+y,side*c+10,side*r+19);
+    }
+    return out.toDataURL('image/png').split(',')[1];
+  };
+  window.faceSheet=()=>{
+    const poses=[0,.035,.09,.15,.2,.25,.35,.5,.7,1].map(o=>({ParamEyeLOpen:o,ParamEyeROpen:o}));
+    poses.push({ParamEyeLOpen:0},{ParamEyeROpen:0},{ParamEyeLOpen:0,ParamEyeROpen:0,ParamEyeLSmile:1,ParamEyeRSmile:1},{},{});
+    poses.push(...Object.values(StudioMotion.vowels).map(([o,f])=>({ParamMouthOpenY:o,ParamMouthForm:f})));
+    poses.push(...stage.expressions.map(e=>StudioMotion.blend({},e.params,stage.defaults)));
+    matte(1250,Math.ceil(poses.length/5)*250);
+    stage.camera('face');
+    for(let i=0;i<poses.length;i++){
+      stage.setPose(poses[i]);stage.draw();
+      pen.drawImage(stage.canvas,(i%5)*250,Math.floor(i/5)*250,250,250);
+    }
+    return out.toDataURL('image/png').split(',')[1];
+  };
+  window.detailSheet=(kind)=>{
+    const mouth=kind==='mouth';
+    const series=mouth?[0,.025,.055,.095,.12,.15,.18,.25,.35,.5,.65,.82,1]:
+        [0,.035,.095,.15,.18,.20,.22,.225,.23,.235,.24,.25,.35,.55,.85,1];
+    const cols=mouth?5:4,rows=mouth?series.length:Math.ceil(series.length*2/cols);
+    const w=mouth?248:350,h=mouth?114:172;
+    matte(w*cols,h*rows);
+    stage.camera(mouth?'mouth':'face');
+    let i=0;
+    const tile=(p,label)=>{
+      const x=i%cols*w,y=Math.floor(i/cols)*h;
+      stage.setPose(p);stage.draw();
+      const sz=stage.canvas.width;
+      const top=mouth?.5:stage.profile==='alan-r19'?.42:.495;
+      pen.drawImage(stage.canvas,0,sz*(top-h/w/2),sz,sz*h/w,x,y,w,h);
+      pen.font='bold 13px monospace';pen.fillStyle='#fffaf0ed';
+      pen.fillRect(x+3,y+2,pen.measureText(label).width+8,18);
+      pen.fillStyle='#174759';pen.fillText(label,x+7,y+16);i++;
+    };
+    if(mouth) {
+      for(const o of series)for(const f of [-1,-.35,0,.45,1])
+        tile({ParamMouthOpenY:o,ParamMouthForm:f},o+' / '+f);
+    }else{
+      for(const s of [0,1])for(const o of series)
+        tile({ParamEyeLOpen:o,ParamEyeROpen:o,ParamEyeLSmile:s,ParamEyeRSmile:s},o+' / '+s);
+    }
+    return out.toDataURL('image/png').split(',')[1];
+  };
+  window.captureSequence=(inputs,indices,warmup)=>{
+    // This call must start in a new page with an unadvanced physics object.
+    stage.camera('turn');stage.setPose(inputs[0],warmup);
+    const frames={};
+    for(let i=0;i<=Math.max(...indices);i++){
+      stage.setPose(inputs[i],1);
+      if(!indices.includes(i))continue;
+      stage.draw();
+      frames[i]={png:stage.canvas.toDataURL('image/png').split(',')[1],values:stage.actual()};
+    }
+    return frames;
+  };
+  window.prepare=opt=>{
+    stage.camera(opt.shot==='quiet'?'face':opt.shot);
+    if(opt.physics)stage.setPose({},240);
+    matte(1600,1600);
+    const bg=pen.getImageData(0,0,1600,1600);
+    const plate=document.createElement('canvas');
+    plate.width=plate.height=1600;plate.getContext('2d').putImageData(bg,0,0);
+    window.take=i=>{
+      stage.frame(i,opt);
+      pen.drawImage(plate,0,0);pen.drawImage(stage.canvas,0,0);
+      return out.toDataURL('image/jpeg',.98).split(',')[1];
+    };
+    return stage.hash;
+  };
+  window.stage=stage;
+})().catch(err=>{window.failure=String(err);});
+</script></body></html>

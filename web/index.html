@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src blob: data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-eval'; connect-src blob: data:; worker-src blob:">
+<title>Live2D · 原生模型校样</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="mark"><svg viewBox="0 0 40 40" aria-hidden="true"><path fill="#ffc675" d="M20 0Q22 18 40 20Q22 23 20 40Q18 22 0 20Q18 18 20 0"/></svg>LIVE2D <span>/</span> STUDIO</div>
+<div class="status" id="loading" aria-live="polite">正在加载本地模型…</div></header>
+<main>
+<section class="paper">
+  <div class="top"><div><small>01　NATIVE VIEW</small><h1 id="title">原生模型校样</h1></div>
+  <select id="camera" aria-label="镜头"><option value="half">半身</option><option value="turn">头肩</option><option value="face">表情近景</option><option value="mouth">口型近景</option></select></div>
+  <div id="screens"></div>
+  <div class="strip"><div class="seg"><button id="play">播放</button><select aria-label="动作" id="shot"><option value="half">20 秒半身</option><option value="turn">8 秒转头</option><option value="quiet">16 秒轻表情</option></select></div>
+  <select aria-label="速度" id="speed"><option value="1">1 ×</option><option value=".5">½ ×</option><option value=".25">¼ ×</option></select><button id="reset">回到零位</button></div>
+  <input type="range" id="time" aria-label="时间轴" min="0" max="1199" value="0">
+  <div class="meta"><span id="counter">0 / 1200</span><span>拖动画布转头 · H 去发 · B 后发 · 空格播放</span></div>
+  <details><summary>原生参数与文件指纹</summary><pre id="params"></pre></details>
+</section>
+<aside>
+  <small>02　ORIENTATION</small>
+  <div class="row"><h2>角度与遮挡</h2><label><input id="limit" type="checkbox" checked>直播限位</label></div>
+  <div id="grid" aria-label="七乘五姿势"></div>
+  <div class="meta"><span>左 −36°</span><span>完整姿势需关限位</span><span>右 +36°</span></div>
+  <div id="angles"></div>
+  <div class="triple" id="mode"><button data-mode="full" class="on">完整</button><button data-mode="bare">去发 H</button><button data-mode="rear">后发 B</button></div>
+  <div class="row switches"><label><input id="physics" type="checkbox" checked>物理</label><label><input id="body" type="checkbox" checked>身体</label><label><input id="closed" type="checkbox">固定闭口</label></div>
+  <hr><small>03　EXPRESSION</small>
+  <div class="row"><h2>眉眼与口型</h2><select id="mood" aria-label="表情"><option value="-1">原画默认</option></select></div>
+  <div id="facial"></div>
+  <div class="triple" id="vowels"><button data-vowel="rest">闭口</button></div>
+  <div class="triple"><button id="winkL">左眼</button><button id="blink">眨眼</button><button id="winkR">右眼</button></div>
+  <hr><small>04　FILM</small><div id="amplitude"></div>
+  <button id="gentle">闭口 · 80% 动作</button>
+  <p>直播限位只影响本页和配套出片命令。检查完整行程时请关闭限位并保持幅度 100%。</p>
+</aside>
+</main>
+<script src="core.js"></script><script src="pixi.js"></script><script src="adapter.js"></script>
+<script src="models.js"></script><script src="motion.js"></script><script src="runtime.js"></script><script src="workbench.js"></script>
+</body></html>

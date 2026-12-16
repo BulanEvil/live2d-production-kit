@@ -1,0 +1,200 @@
+{
+  "case": "alan-r19",
+  "inputs": "owner-held locked Project",
+  "date": "2026-12-16",
+  "static": {
+    "mae": 6.652595269103847,
+    "threshold": 8,
+    "empty": [],
+    "debris": 0,
+    "editing_layers": 42,
+    "binding_layers": 41,
+    "edit_only": [
+      "o_mouth"
+    ]
+  },
+  "readback": {
+    "passed": true,
+    "objects": 181,
+    "parameters": 48,
+    "bindings": 235,
+    "differences": {
+      "parameters": [],
+      "axes": [],
+      "objects": [],
+      "project_unbound": [],
+      "project_undeclared": [],
+      "cmo3_unbound": [],
+      "cmo3_undeclared": [],
+      "reference_axes": [],
+      "reference_parameters": []
+    },
+    "scope": "PSD2Live import, parameter ranges and keys at four decimals only"
+  },
+  "type": "owner-supplied stress generator with native range adaptation",
+  "probe": {
+    "moc_sha256": "3b2dcbd532ebb7728975a5c0553cd636bf3f1e3d605eb69a33c77ea61fe3811c",
+    "parameters": 48,
+    "drawables": 48,
+    "counts": {
+      "key35": 35,
+      "native65": 65,
+      "extended65": 65,
+      "interpolated171": 171,
+      "oral120": 120,
+      "sweep240": 240,
+      "vowels175": 175,
+      "contact245": 245,
+      "lids385": 385,
+      "winks140": 140,
+      "expressionBlend": 189,
+      "tracking": 378,
+      "trackingClosed": 42,
+      "stress1680": 1680
+    },
+    "passed": false,
+    "problems": {},
+    "exposure": {},
+    "unknown": [],
+    "blinkOverrides": [],
+    "physics": true,
+    "touches": {
+      "uniqueFrames": 0,
+      "byOutput": {}
+    },
+    "seamStats": [
+      {
+        "label": "side_hair_r / rear_cap",
+        "anchorDistance": 9.277134015229816,
+        "fixed": {
+          "missing": 0,
+          "gaps": 0,
+          "maximum": 0
+        },
+        "tracked": {
+          "missing": 0,
+          "gaps": 0,
+          "maximum": 0
+        }
+      },
+      {
+        "label": "rear_cap / side_hair_l",
+        "anchorDistance": 12.679838341816534,
+        "fixed": {
+          "missing": 0,
+          "gaps": 0,
+          "maximum": 0
+        },
+        "tracked": {
+          "missing": 0,
+          "gaps": 0,
+          "maximum": 0
+        }
+      },
+      {
+        "label": "rear_cap / tie_root",
+        "anchorDistance": 17.95966596135774,
+        "fixed": {
+          "missing": 129,
+          "gaps": 0,
+          "maximum": 0
+        },
+        "tracked": {
+          "missing": 0,
+          "gaps": 0,
+          "maximum": 0
+        }
+      },
+      {
+        "label": "tie_root / back hair",
+        "anchorDistance": 17.95966596135774,
+        "fixed": {
+          "missing": 129,
+          "gaps": 7,
+          "maximum": 54.68206213714734
+        },
+        "tracked": {
+          "missing": 0,
+          "gaps": 0,
+          "maximum": 0
+        }
+      }
+    ],
+    "scripts": {
+      "probe.js": "1e28eabbbda1403e949f67c471eceeee9ba6083beb602337261b9cd1dd397665",
+      "motion.js": "7ea2b3bde82257fe44373bf6f29aab3f4b0f968be5e1a4254c84df7bb932471d",
+      "runtime.js": "66b3ccc3f666ece543aef38c2dc1b31e501257590eec2950a8453be473a072c9",
+      "sampler.html": "be456da3ce1e2be27fd846ed459d400d1a55dfa08f91087399657596984b6c2d"
+    },
+    "warmup_steps": 120,
+    "replay": {
+      "frames": [
+        0,
+        1,
+        179,
+        180,
+        181,
+        344,
+        345,
+        346,
+        347,
+        419,
+        420,
+        421,
+        955,
+        956,
+        957,
+        1079,
+        1080,
+        1081,
+        1558,
+        1559,
+        1560,
+        1618,
+        1619,
+        1620,
+        1678,
+        1679
+      ],
+      "max_output_delta": 0.0
+    },
+    "scope": "Core geometry and parameter checks. Blink overrides and touches require separate review.",
+    "drive_input_sha256": "d022b3d5ce71aadeb9fd90a3d7fb0e566dc34252bdfb959c890b20d2c3b449f5"
+  },
+  "samples": 3930,
+  "untested": [
+    "official editor reopen",
+    "CAN3",
+    "physical camera",
+    "phone device",
+    "another host"
+  ],
+  "rebuild": {
+    "method": "recreated PSD",
+    "inputs": 84,
+    "layers": {
+      "missing": [],
+      "unexpected": [],
+      "changed": [],
+      "matched": 5
+    },
+    "runtime": {
+      "missing": [],
+      "unexpected": [],
+      "changed": [
+        "Alan.can3",
+        "Alan.cmo3"
+      ],
+      "matched": 32
+    },
+    "psd_pass": true,
+    "runtime_identical": false
+  },
+  "worst_fixed": {
+    "frame": 956,
+    "cut": 3,
+    "method": "fixed",
+    "y": 301.184,
+    "gap": 54.68206213714734
+  }
+}

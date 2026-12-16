@@ -1,0 +1,266 @@
+object,parameter,keys
+mesh:ArtMeshEyebrowL,ParamBrowLY,-1.0 0.0 1.0
+mesh:ArtMeshEyebrowR,ParamBrowRY,-1.0 0.0 1.0
+mesh:ArtMeshEyelashL,ParamEyeLOpen,0.0 0.06 0.12 0.2 0.22 0.223 0.225 0.227 0.23 0.235 0.24 0.25 0.32 0.5 0.75 1.0
+mesh:ArtMeshEyelashL,ParamEyeLSmile,0.0 1.0
+mesh:ArtMeshEyelashL_SeeThrough,ParamEyeLOpen,0.0 0.06 0.12 0.2 0.22 0.223 0.225 0.227 0.23 0.235 0.24 0.25 0.32 0.5 0.75 1.0
+mesh:ArtMeshEyelashL_SeeThrough,ParamEyeLSmile,0.0 1.0
+mesh:ArtMeshEyelashR,ParamEyeROpen,0.0 0.06 0.12 0.2 0.22 0.223 0.225 0.227 0.23 0.235 0.24 0.25 0.32 0.5 0.75 1.0
+mesh:ArtMeshEyelashR,ParamEyeRSmile,0.0 1.0
+mesh:ArtMeshEyelashR_SeeThrough,ParamEyeROpen,0.0 0.06 0.12 0.2 0.22 0.223 0.225 0.227 0.23 0.235 0.24 0.25 0.32 0.5 0.75 1.0
+mesh:ArtMeshEyelashR_SeeThrough,ParamEyeRSmile,0.0 1.0
+mesh:ArtMeshEyewhiteL,ParamEyeLOpen,0.0 0.06 0.12 0.2 0.22 0.23 0.235 0.24 0.25 0.32 0.5 0.75 1.0
+mesh:ArtMeshEyewhiteL_SeeThrough,ParamEyeLOpen,0.0 0.06 0.12 0.2 0.22 0.23 0.235 0.24 0.25 0.32 0.5 0.75 1.0
+mesh:ArtMeshEyewhiteR,ParamEyeROpen,0.0 0.06 0.12 0.2 0.22 0.23 0.235 0.24 0.25 0.32 0.5 0.75 1.0
+mesh:ArtMeshEyewhiteR_SeeThrough,ParamEyeROpen,0.0 0.06 0.12 0.2 0.22 0.23 0.235 0.24 0.25 0.32 0.5 0.75 1.0
+mesh:ArtMeshIridesL,ParamEyeBallForm,-1.0 0.0 1.0
+mesh:ArtMeshIridesL,ParamEyeLOpen,0.0 0.06 0.12 0.2 0.22 0.23 0.235 0.24 0.25 0.32 0.5 0.75 1.0
+mesh:ArtMeshIridesL_SeeThrough,ParamEyeBallForm,-1.0 0.0 1.0
+mesh:ArtMeshIridesL_SeeThrough,ParamEyeLOpen,0.0 0.06 0.12 0.2 0.22 0.23 0.235 0.24 0.25 0.32 0.5 0.75 1.0
+mesh:ArtMeshIridesR,ParamEyeBallForm,-1.0 0.0 1.0
+mesh:ArtMeshIridesR,ParamEyeROpen,0.0 0.06 0.12 0.2 0.22 0.23 0.235 0.24 0.25 0.32 0.5 0.75 1.0
+mesh:ArtMeshIridesR_SeeThrough,ParamEyeBallForm,-1.0 0.0 1.0
+mesh:ArtMeshIridesR_SeeThrough,ParamEyeROpen,0.0 0.06 0.12 0.2 0.22 0.23 0.235 0.24 0.25 0.32 0.5 0.75 1.0
+mesh:ArtMeshLayer10,ParamMouthForm,-1.0 -0.45 -0.35 -0.16 -0.06 0.0 0.2 0.45 0.65 1.0
+mesh:ArtMeshLayer10,ParamMouthOpenY,0.0 0.025 0.055 0.095 0.12 0.18 0.25 0.35 0.5 0.65 0.82 1.0
+mesh:ArtMeshLayer11,ParamMouthForm,-1.0 -0.45 -0.35 -0.16 -0.06 0.0 0.2 0.45 0.65 1.0
+mesh:ArtMeshLayer11,ParamMouthOpenY,0.0 0.025 0.055 0.095 0.12 0.18 0.25 0.35 0.5 0.65 0.82 1.0
+mesh:ArtMeshLayer12,ParamAngleY,-30.0 0.0 8.0 15.0 22.0 27.0 30.0
+mesh:ArtMeshLayer18,ParamBodyAngleX,-10.0 0.0 10.0
+mesh:ArtMeshLayer18,ParamBodyAngleZ,-10.0 0.0 10.0
+mesh:ArtMeshLayer19,ParamBodyAngleX,-10.0 0.0 10.0
+mesh:ArtMeshLayer19,ParamBodyAngleZ,-10.0 0.0 10.0
+mesh:ArtMeshLayer20,ParamBodyAngleX,-10.0 0.0 10.0
+mesh:ArtMeshLayer20,ParamBodyAngleZ,-10.0 0.0 10.0
+mesh:ArtMeshLayer21,ParamAngleY,-30.0 0.0 15.0 30.0
+mesh:ArtMeshLayer22,ParamAngleY,-30.0 0.0 15.0 30.0
+mesh:ArtMeshLayer4,ParamAngleX,-30.0 -15.0 0.0 18.0 30.0
+mesh:ArtMeshLayer5,ParamAngleX,-30.0 -15.0 0.0 18.0 30.0
+mesh:ArtMeshLayerL2,ParamEyeLOpen,0.0 0.06 0.12 0.2 0.22 0.223 0.225 0.227 0.23 0.235 0.24 0.25 0.32 0.5 0.75 1.0
+mesh:ArtMeshLayerL2,ParamEyeLSmile,0.0 0.45 0.525 0.6 1.0
+mesh:ArtMeshLayerL3,ParamEyeLOpen,0.0 0.06 0.12 0.2 0.22 0.223 0.225 0.227 0.23 0.235 0.24 0.25 0.32 0.5 0.75 1.0
+mesh:ArtMeshLayerL3,ParamEyeLSmile,0.0 0.45 0.525 0.6 1.0
+mesh:ArtMeshLayerL4,ParamEyeLOpen,0.0 0.25 0.35 0.6 1.0
+mesh:ArtMeshLayerL5,ParamEyeLOpen,0.0 0.06 0.12 0.2 0.22 0.23 0.235 0.24 0.25 0.32 0.5 0.75 1.0
+mesh:ArtMeshLayerR2,ParamEyeROpen,0.0 0.06 0.12 0.2 0.22 0.223 0.225 0.227 0.23 0.235 0.24 0.25 0.32 0.5 0.75 1.0
+mesh:ArtMeshLayerR2,ParamEyeRSmile,0.0 0.45 0.525 0.6 1.0
+mesh:ArtMeshLayerR3,ParamEyeROpen,0.0 0.06 0.12 0.2 0.22 0.223 0.225 0.227 0.23 0.235 0.24 0.25 0.32 0.5 0.75 1.0
+mesh:ArtMeshLayerR3,ParamEyeRSmile,0.0 0.45 0.525 0.6 1.0
+mesh:ArtMeshLayerR4,ParamEyeROpen,0.0 0.25 0.35 0.6 1.0
+mesh:ArtMeshLayerR5,ParamEyeROpen,0.0 0.06 0.12 0.2 0.22 0.23 0.235 0.24 0.25 0.32 0.5 0.75 1.0
+mesh:ArtMeshMouth,ParamMouthForm,-1.0 -0.45 -0.35 -0.16 -0.06 0.0 0.2 0.45 0.65 1.0
+mesh:ArtMeshMouth,ParamMouthOpenY,0.0 0.025 0.055 0.095 0.12 0.18 0.25 0.35 0.5 0.65 0.82 1.0
+mesh:ArtMeshMouth_lip_0,ParamMouthForm,-1.0 0.0 1.0
+mesh:ArtMeshMouth_lip_0,ParamMouthOpenY,0.0 0.5 1.0
+mesh:ArtMeshMouth_lip_1,ParamMouthForm,-1.0 0.0 1.0
+mesh:ArtMeshMouth_lip_1,ParamMouthOpenY,0.0 0.5 1.0
+mesh:ArtMeshTongue,ParamMouthForm,-1.0 -0.45 -0.35 -0.16 -0.06 0.0 0.2 0.45 0.65 1.0
+mesh:ArtMeshTongue,ParamMouthOpenY,0.0 0.025 0.055 0.095 0.12 0.15 0.18 0.25 0.35 0.5 0.65 0.82 1.0
+rotation:DeformHeadRotation,ParamAngleZ,-30.0 0.0 30.0
+rotation:DeformHeadRotation,ParamBodyLean,-10.0 0.0 10.0
+rotation:DeformHeadRotation,ParamProportion,-10.0 0.0 10.0
+rotation:Grav_planned_18d609cf6c2a4867,ParamAngleZ,-30.0 0.0 30.0
+rotation:Grav_planned_18d609cf6c2a4867,ParamBodyAngleZ,-10.0 0.0 10.0
+rotation:Grav_planned_3155892b0b9c9eff,ParamAngleZ,-30.0 0.0 30.0
+rotation:Grav_planned_3155892b0b9c9eff,ParamBodyAngleZ,-10.0 0.0 10.0
+rotation:Grav_planned_44ec6a4452571395,ParamAngleZ,-30.0 0.0 30.0
+rotation:Grav_planned_44ec6a4452571395,ParamBodyAngleZ,-10.0 0.0 10.0
+rotation:Grav_planned_71e177531d26b859,ParamAngleZ,-30.0 0.0 30.0
+rotation:Grav_planned_71e177531d26b859,ParamBodyAngleZ,-10.0 0.0 10.0
+rotation:Grav_planned_a117e03c2ff21df8,ParamAngleZ,-30.0 0.0 30.0
+rotation:Grav_planned_a117e03c2ff21df8,ParamBodyAngleZ,-10.0 0.0 10.0
+rotation:Grav_planned_af0c2298bbcc9ca8,ParamAngleZ,-30.0 0.0 30.0
+rotation:Grav_planned_af0c2298bbcc9ca8,ParamBodyAngleZ,-10.0 0.0 10.0
+rotation:Grav_planned_d0944f685c15c47e,ParamAngleZ,-30.0 0.0 30.0
+rotation:Grav_planned_d0944f685c15c47e,ParamBodyAngleZ,-10.0 0.0 10.0
+rotation:Grav_planned_d77dfff40aae4eb3,ParamAngleZ,-30.0 0.0 30.0
+rotation:Grav_planned_d77dfff40aae4eb3,ParamBodyAngleZ,-10.0 0.0 10.0
+rotation:JointNeck,ParamAngleX,-30.0 0.0 30.0
+rotation:JointPlanned_18d609cf6c2a4867,ParamPlanned_18d609cf6c2a4867,-1.0 0.0 1.0
+rotation:JointPlanned_3155892b0b9c9eff,ParamPlanned_3155892b0b9c9eff,-1.0 0.0 1.0
+rotation:JointPlanned_44ec6a4452571395,ParamPlanned_44ec6a4452571395,-1.0 0.0 1.0
+rotation:JointPlanned_71e177531d26b859,ParamPlanned_71e177531d26b859,-1.0 0.0 1.0
+rotation:JointPlanned_a117e03c2ff21df8,ParamPlanned_a117e03c2ff21df8,-1.0 0.0 1.0
+rotation:JointPlanned_af0c2298bbcc9ca8,ParamPlanned_af0c2298bbcc9ca8,-1.0 0.0 1.0
+rotation:JointPlanned_d0944f685c15c47e,ParamPlanned_d0944f685c15c47e,-1.0 0.0 1.0
+rotation:JointPlanned_d77dfff40aae4eb3,ParamPlanned_d77dfff40aae4eb3,-1.0 0.0 1.0
+rotation:JointSpine,ParamAngleX,-30.0 0.0 30.0
+rotation:JointSpine,ParamBodyAngleX,-10.0 0.0 10.0
+rotation:Mount_clip_blue,ParamOrnamentSwing,-1.0 0.0 1.0
+rotation:Mount_clip_gold,ParamOrnamentSwing,-1.0 0.0 1.0
+rotation:Mount_facet_blue,ParamOrnamentSwing,-1.0 0.0 1.0
+rotation:Mount_facet_gold,ParamOrnamentSwing,-1.0 0.0 1.0
+rotation:Mount_lace_return,ParamOrnamentSwing,-1.0 0.0 1.0
+rotation:Mount_maid_band,ParamOrnamentSwing,-1.0 0.0 1.0
+rotation:RotVBMouthX,ParamMouthX,-1.0 0.0 1.0
+warp:ArcRestL,ParamEyeLSmile,0.0 0.45 0.6 1.0
+warp:ArcRestR,ParamEyeRSmile,0.0 0.45 0.6 1.0
+warp:ArcSmileL,ParamEyeLSmile,0.0 0.45 0.6 1.0
+warp:ArcSmileR,ParamEyeRSmile,0.0 0.45 0.6 1.0
+warp:AurpinnaA,ParamAngleX,-30.0 -21.0 -12.6 0.0 12.6 21.0 30.0
+warp:AurpinnaA,ParamAngleY,-30.0 -15.0 0.0 15.0 30.0
+warp:AurpinnaB,ParamAngleX,-30.0 -21.0 -12.6 0.0 12.6 21.0 30.0
+warp:AurpinnaB,ParamAngleY,-30.0 -15.0 0.0 15.0 30.0
+warp:CheekVolume,ParamCheekPuff,0.0 1.0
+warp:ChestPitch,ParamBodyAngleY,-10.0 0.0 10.0
+warp:DeformBodyLean,ParamBodyLean,-10.0 0.0 10.0
+warp:DeformBodyLean,ParamProportion,-10.0 0.0 10.0
+warp:DeformBodyXY,ParamBodyAngleX,-10.0 0.0 10.0
+warp:DeformBodyXY,ParamBodyAngleY,-10.0 0.0 10.0
+warp:DeformBodyZBreath,ParamBodyAngleZ,-10.0 0.0 10.0
+warp:DeformBodyZBreath,ParamBreath,0.0 0.5 1.0
+warp:DeformBrowShapeL,ParamAngleX,-30.0 0.0 30.0
+warp:DeformBrowShapeL,ParamAngleY,-30.0 0.0 30.0
+warp:DeformBrowShapeL,ParamBodyLean,-10.0 0.0 10.0
+warp:DeformBrowShapeR,ParamAngleX,-30.0 0.0 30.0
+warp:DeformBrowShapeR,ParamAngleY,-30.0 0.0 30.0
+warp:DeformBrowShapeR,ParamBodyLean,-10.0 0.0 10.0
+warp:DeformEyeGazeL,ParamEyeBallX,-1.0 0.0 1.0
+warp:DeformEyeGazeL,ParamEyeBallY,-1.0 0.0 1.0
+warp:DeformEyeGazeR,ParamEyeBallX,-1.0 0.0 1.0
+warp:DeformEyeGazeR,ParamEyeBallY,-1.0 0.0 1.0
+warp:DeformEyeShapeL,ParamAngleX,-30.0 0.0 30.0
+warp:DeformEyeShapeL,ParamAngleY,-30.0 0.0 30.0
+warp:DeformEyeShapeL,ParamBodyLean,-10.0 0.0 10.0
+warp:DeformEyeShapeR,ParamAngleX,-30.0 0.0 30.0
+warp:DeformEyeShapeR,ParamAngleY,-30.0 0.0 30.0
+warp:DeformEyeShapeR,ParamBodyLean,-10.0 0.0 10.0
+warp:DeformFaceContour,ParamAngleX,-30.0 0.0 30.0
+warp:DeformFaceNinePose,ParamAngleX,-30.0 0.0 30.0
+warp:DeformFaceNinePose,ParamAngleY,-30.0 0.0 30.0
+warp:DeformFaceNinePose,ParamBodyLean,-10.0 0.0 10.0
+warp:DeformHairBackFollow,ParamAngleX,-30.0 0.0 30.0
+warp:DeformHairBackFollow,ParamAngleY,-30.0 0.0 30.0
+warp:DeformHairBackFollow,ParamAngleZ,-30.0 0.0 30.0
+warp:DeformHairBackFollow,ParamBodyLean,-10.0 0.0 10.0
+warp:DeformHairBackPhysics,ParamHairBack,-1.0 0.0 1.0
+warp:DeformHairFrontFollow,ParamAngleX,-30.0 0.0 30.0
+warp:DeformHairFrontFollow,ParamAngleY,-30.0 0.0 30.0
+warp:DeformHairFrontFollow,ParamBodyLean,-10.0 0.0 10.0
+warp:DeformHairFrontPhysics,ParamHairFront,-1.0 0.0 1.0
+warp:DeformHeadContainer,ParamAngleX,-30.0 0.0 30.0
+warp:DeformHeadContainer,ParamAngleY,-30.0 0.0 30.0
+warp:DeformHeadContainer,ParamBodyLean,-10.0 0.0 10.0
+warp:DeformIrisPreserveL,ParamAngleX,-30.0 0.0 30.0
+warp:DeformIrisPreserveL,ParamAngleY,-30.0 0.0 30.0
+warp:DeformIrisPreserveL,ParamBodyLean,-10.0 0.0 10.0
+warp:DeformIrisPreserveR,ParamAngleX,-30.0 0.0 30.0
+warp:DeformIrisPreserveR,ParamAngleY,-30.0 0.0 30.0
+warp:DeformIrisPreserveR,ParamBodyLean,-10.0 0.0 10.0
+warp:DeformMouthShapeBoth,ParamAngleX,-30.0 0.0 30.0
+warp:DeformMouthShapeBoth,ParamAngleY,-30.0 0.0 30.0
+warp:DeformMouthShapeBoth,ParamBodyLean,-10.0 0.0 10.0
+warp:DeformNoseShapeBoth,ParamAngleX,-30.0 0.0 30.0
+warp:DeformNoseShapeBoth,ParamAngleY,-30.0 0.0 30.0
+warp:DeformNoseShapeBoth,ParamBodyLean,-10.0 0.0 10.0
+warp:FrontFollow,ParamHairFront,-1.0 0.0 1.0
+warp:IncisorDepthX,ParamAngleX,-30.0 0.0 30.0
+warp:IncisorDepthY,ParamAngleY,-30.0 0.0 30.0
+warp:IrisProjectL,ParamAngleX,-30.0 -21.0 -12.6 0.0 12.6 21.0 30.0
+warp:IrisProjectL,ParamAngleY,-30.0 -15.0 0.0 15.0 30.0
+warp:IrisProjectR,ParamAngleX,-30.0 -21.0 -12.6 0.0 12.6 21.0 30.0
+warp:IrisProjectR,ParamAngleY,-30.0 -15.0 0.0 15.0 30.0
+warp:JawSpeech,ParamMouthOpenY,0.0 0.2 0.5 0.8 1.0
+warp:Length_side_hair_l,ParamPlanned_44ec6a4452571395,-1.0 -0.5 0.0 0.5 1.0
+warp:Length_side_hair_r,ParamPlanned_3155892b0b9c9eff,-1.0 -0.5 0.0 0.5 1.0
+warp:LidApertureL,ParamEyeLOpen,0.0 0.22 0.235 0.3 0.5 0.75 1.0
+warp:LidApertureL,ParamEyeLSmile,0.0 0.45 0.6 1.0
+warp:LidApertureR,ParamEyeROpen,0.0 0.22 0.235 0.3 0.5 0.75 1.0
+warp:LidApertureR,ParamEyeRSmile,0.0 0.45 0.6 1.0
+warp:LidFoldL,ParamEyeLOpen,0.0 0.22 0.235 0.3 0.5 0.75 1.0
+warp:LidFoldL,ParamEyeLSmile,0.0 0.45 0.6 1.0
+warp:LidFoldR,ParamEyeROpen,0.0 0.22 0.235 0.3 0.5 0.75 1.0
+warp:LidFoldR,ParamEyeRSmile,0.0 0.45 0.6 1.0
+warp:LidLowerL,ParamEyeLOpen,0.0 0.22 0.235 0.3 0.5 0.75 1.0
+warp:LidLowerL,ParamEyeLSmile,0.0 0.45 0.6 1.0
+warp:LidLowerR,ParamEyeROpen,0.0 0.22 0.235 0.3 0.5 0.75 1.0
+warp:LidLowerR,ParamEyeRSmile,0.0 0.45 0.6 1.0
+warp:LidUpperL,ParamEyeLOpen,0.0 0.22 0.235 0.3 0.5 0.75 1.0
+warp:LidUpperL,ParamEyeLSmile,0.0 0.45 0.6 1.0
+warp:LidUpperR,ParamEyeROpen,0.0 0.22 0.235 0.3 0.5 0.75 1.0
+warp:LidUpperR,ParamEyeRSmile,0.0 0.45 0.6 1.0
+warp:LipAperture,ParamMouthForm,-1.0 -0.45 -0.35 -0.16 -0.06 0.0 0.2 0.45 0.65 1.0
+warp:LipAperture,ParamMouthOpenY,0.0 0.025 0.055 0.095 0.12 0.18 0.25 0.35 0.5 0.65 0.82 1.0
+warp:LipProfile,ParamAngleY,-30.0 0.0 15.0 30.0
+warp:LipSmile,ParamMouthForm,-1.0 0.0 1.0
+warp:Pitch_back_hair,ParamRearLift,-1.0 0.0 1.0
+warp:Pitch_back_strand_l,ParamRearLift,-1.0 0.0 1.0
+warp:Pitch_back_strand_r,ParamRearLift,-1.0 0.0 1.0
+warp:Pitch_bang_c,ParamFringeLift,-1.0 0.0 1.0
+warp:Pitch_bang_l,ParamFringeLift,-1.0 0.0 1.0
+warp:Pitch_bang_r,ParamFringeLift,-1.0 0.0 1.0
+warp:Pitch_maid_band,ParamFrillLift,-1.0 0.0 1.0
+warp:Pitch_side_hair_l,ParamSideLiftL,-1.0 0.0 1.0
+warp:Pitch_side_hair_r,ParamSideLiftR,-1.0 0.0 1.0
+warp:Pitch_tuft,ParamTuftLift,-1.0 0.0 1.0
+warp:RearCurtain,ParamHairBack,-1.0 0.0 1.0
+warp:Settle_side_hair_l,ParamAngleZ,-30.0 -15.0 0.0 15.0 30.0
+warp:Settle_side_hair_r,ParamAngleZ,-30.0 -15.0 0.0 15.0 30.0
+warp:TeethArc,ParamMouthForm,-1.0 -0.45 -0.35 -0.16 -0.06 0.0 0.2 0.45 0.65 1.0
+warp:TeethArc,ParamMouthOpenY,0.0 0.025 0.055 0.095 0.12 0.18 0.25 0.35 0.5 0.65 0.82 1.0
+warp:TongueDepthX,ParamAngleX,-30.0 0.0 30.0
+warp:TongueDepthY,ParamAngleY,-30.0 0.0 30.0
+warp:TongueDome,ParamMouthForm,-1.0 -0.45 -0.35 -0.16 -0.06 0.0 0.2 0.45 0.65 1.0
+warp:TongueDome,ParamMouthOpenY,0.0 0.025 0.055 0.095 0.12 0.18 0.25 0.35 0.5 0.65 0.82 1.0
+warp:WarpNapeRoll,ParamAngleZ,-30.0 -20.0 -10.0 0.0 10.0 20.0 30.0
+warp:WarpTail_planned_3155892b0b9c9eff,ParamPlanned_3155892b0b9c9effTail,-1.0 0.0 1.0
+warp:WarpTail_planned_44ec6a4452571395,ParamPlanned_44ec6a4452571395Tail,-1.0 0.0 1.0
+warp:WarpTail_planned_71e177531d26b859,ParamPlanned_71e177531d26b859Tail,-1.0 0.0 1.0
+warp:WarpTail_planned_d77dfff40aae4eb3,ParamPlanned_d77dfff40aae4eb3Tail,-1.0 0.0 1.0
+warp:WarpVBBrowL,ParamBrowLForm,-1.0 0.0 1.0
+warp:WarpVBBrowR,ParamBrowRForm,-1.0 0.0 1.0
+warp:WarpVBCheekPuff,ParamCheekPuff,0.0 1.0
+warp:WarpXYBrows,ParamAngleX,-30.0 -21.0 -12.6 0.0 12.6 21.0 30.0
+warp:WarpXYBrows,ParamAngleY,-30.0 -15.0 0.0 15.0 30.0
+warp:WarpXYCranium,ParamAngleX,-30.0 -21.0 -12.6 0.0 12.6 21.0 30.0
+warp:WarpXYCranium,ParamAngleY,-30.0 -15.0 0.0 15.0 30.0
+warp:WarpXYEyes,ParamAngleX,-30.0 -21.0 -12.6 0.0 12.6 21.0 30.0
+warp:WarpXYEyes,ParamAngleY,-30.0 -15.0 0.0 15.0 30.0
+warp:WarpXYFace,ParamAngleX,-30.0 -21.0 -12.6 0.0 12.6 21.0 30.0
+warp:WarpXYFace,ParamAngleY,-30.0 -15.0 0.0 15.0 30.0
+warp:WarpXYFrontHair,ParamAngleX,-30.0 -21.0 -12.6 0.0 12.6 21.0 30.0
+warp:WarpXYFrontHair,ParamAngleY,-30.0 -15.0 0.0 15.0 30.0
+warp:WarpXYMouth,ParamAngleX,-30.0 -21.0 -12.6 0.0 12.6 21.0 30.0
+warp:WarpXYMouth,ParamAngleY,-30.0 -15.0 0.0 15.0 30.0
+warp:WarpXYNeckFollow,ParamAngleX,-30.0 -21.0 -12.6 0.0 12.6 21.0 30.0
+warp:WarpXYNeckFollow,ParamAngleY,-30.0 -15.0 0.0 15.0 30.0
+warp:WarpXYNose,ParamAngleX,-30.0 -21.0 -12.6 0.0 12.6 21.0 30.0
+warp:WarpXYNose,ParamAngleY,-30.0 -15.0 0.0 15.0 30.0
+warp:WarpXY_back_hair,ParamAngleX,-30.0 -21.0 -12.6 0.0 12.6 21.0 30.0
+warp:WarpXY_back_hair,ParamAngleY,-30.0 -15.0 0.0 15.0 30.0
+warp:WarpXY_back_strand_l,ParamAngleX,-30.0 -21.0 -12.6 0.0 12.6 21.0 30.0
+warp:WarpXY_back_strand_l,ParamAngleY,-30.0 -15.0 0.0 15.0 30.0
+warp:WarpXY_back_strand_r,ParamAngleX,-30.0 -21.0 -12.6 0.0 12.6 21.0 30.0
+warp:WarpXY_back_strand_r,ParamAngleY,-30.0 -15.0 0.0 15.0 30.0
+warp:WarpXY_bang_c,ParamAngleX,-30.0 -21.0 -12.6 0.0 12.6 21.0 30.0
+warp:WarpXY_bang_c,ParamAngleY,-30.0 -15.0 0.0 15.0 30.0
+warp:WarpXY_bang_l,ParamAngleX,-30.0 -21.0 -12.6 0.0 12.6 21.0 30.0
+warp:WarpXY_bang_l,ParamAngleY,-30.0 -15.0 0.0 15.0 30.0
+warp:WarpXY_bang_r,ParamAngleX,-30.0 -21.0 -12.6 0.0 12.6 21.0 30.0
+warp:WarpXY_bang_r,ParamAngleY,-30.0 -15.0 0.0 15.0 30.0
+warp:WarpXY_clip_blue,ParamAngleX,-30.0 -21.0 -12.6 0.0 12.6 21.0 30.0
+warp:WarpXY_clip_blue,ParamAngleY,-30.0 -15.0 0.0 15.0 30.0
+warp:WarpXY_clip_gold,ParamAngleX,-30.0 -21.0 -12.6 0.0 12.6 21.0 30.0
+warp:WarpXY_clip_gold,ParamAngleY,-30.0 -15.0 0.0 15.0 30.0
+warp:WarpXY_crown_roots,ParamAngleX,-30.0 -21.0 -12.6 0.0 12.6 21.0 30.0
+warp:WarpXY_crown_roots,ParamAngleY,-30.0 -15.0 0.0 15.0 30.0
+warp:WarpXY_facet_blue,ParamAngleX,-30.0 -21.0 -12.6 0.0 12.6 21.0 30.0
+warp:WarpXY_facet_blue,ParamAngleY,-30.0 -15.0 0.0 15.0 30.0
+warp:WarpXY_facet_gold,ParamAngleX,-30.0 -21.0 -12.6 0.0 12.6 21.0 30.0
+warp:WarpXY_facet_gold,ParamAngleY,-30.0 -15.0 0.0 15.0 30.0
+warp:WarpXY_lace_return,ParamAngleX,-30.0 -21.0 -12.6 0.0 12.6 21.0 30.0
+warp:WarpXY_lace_return,ParamAngleY,-30.0 -15.0 0.0 15.0 30.0
+warp:WarpXY_maid_band,ParamAngleX,-30.0 -21.0 -12.6 0.0 12.6 21.0 30.0
+warp:WarpXY_maid_band,ParamAngleY,-30.0 -15.0 0.0 15.0 30.0
+warp:WarpXY_rear_cap,ParamAngleX,-30.0 -21.0 -12.6 0.0 12.6 21.0 30.0
+warp:WarpXY_rear_cap,ParamAngleY,-30.0 -15.0 0.0 15.0 30.0
+warp:WarpXY_side_hair_l,ParamAngleX,-30.0 -21.0 -12.6 0.0 12.6 21.0 30.0
+warp:WarpXY_side_hair_l,ParamAngleY,-30.0 -15.0 0.0 15.0 30.0
+warp:WarpXY_side_hair_r,ParamAngleX,-30.0 -21.0 -12.6 0.0 12.6 21.0 30.0
+warp:WarpXY_side_hair_r,ParamAngleY,-30.0 -15.0 0.0 15.0 30.0
+warp:WarpXY_temple_l,ParamAngleX,-30.0 -21.0 -12.6 0.0 12.6 21.0 30.0
+warp:WarpXY_temple_l,ParamAngleY,-30.0 -15.0 0.0 15.0 30.0
+warp:WarpXY_temple_r,ParamAngleX,-30.0 -21.0 -12.6 0.0 12.6 21.0 30.0
+warp:WarpXY_temple_r,ParamAngleY,-30.0 -15.0 0.0 15.0 30.0
+warp:WarpXY_tuft,ParamAngleX,-30.0 -21.0 -12.6 0.0 12.6 21.0 30.0
+warp:WarpXY_tuft,ParamAngleY,-30.0 -15.0 0.0 15.0 30.0

@@ -1,0 +1,19 @@
+{
+  "倾听": {"EyeLOpen":0.89,"EyeROpen":0.87,"BrowLY":-0.18,"BrowRY":-0.12,"EyeBallY":-0.18,"MouthForm":-0.14},
+  "浅笑": {"EyeLOpen":0.87,"EyeROpen":0.89,"EyeLSmile":0.36,"EyeRSmile":0.33,"MouthForm":0.43},
+  "若有所思": {"EyeLOpen":0.82,"EyeROpen":0.8,"EyeBallX":0.22,"EyeBallY":0.12,"BrowLY":0.21,"MouthX":0.16},
+  "欲言又止": {"EyeLOpen":0.83,"EyeROpen":0.93,"EyeBallX":-0.31,"BrowLY":0.13,"MouthForm":-0.2,"MouthOpenY":0.08},
+  "迟疑": {"EyeLOpen":0.83,"EyeROpen":0.93,"BrowLY":0.26,"BrowRY":-0.08,"MouthForm":-0.32},
+  "专注": {"EyeLOpen":0.79,"EyeROpen":0.8,"BrowLY":-0.36,"BrowRY":-0.36,"MouthForm":-0.25},
+  "悄悄看": {"EyeBallX":-0.48,"EyeBallY":-0.12,"EyeLOpen":0.88,"EyeROpen":0.8,"MouthX":-0.18},
+  "松口气": {"EyeLOpen":0.32,"EyeROpen":0.32,"BrowLY":0.1,"BrowRY":0.1,"MouthOpenY":0.23,"MouthForm":-0.15},
+  "害羞": {"EyeBallX":0.32,"EyeBallY":-0.27,"EyeLOpen":0.8,"EyeROpen":0.76,"MouthForm":0.22},
+  "困倦": {"EyeLOpen":0.43,"EyeROpen":0.39,"BrowLY":-0.13,"BrowRY":-0.18,"MouthOpenY":0.17},
+  "担心": {"EyeLOpen":0.88,"EyeROpen":0.87,"BrowLY":0.34,"BrowRY":0.28,"MouthForm":-0.51},
+  "不解": {"EyeBallX":0.14,"EyeLOpen":0.72,"EyeROpen":0.92,"BrowLY":0.4,"BrowRY":-0.24,"MouthX":0.42},
+  "小惊讶": {"BrowLY":0.46,"BrowRY":0.46,"MouthOpenY":0.31,"MouthForm":-0.36},
+  "忍笑": {"EyeLOpen":0.73,"EyeROpen":0.75,"CheekPuff":0.38,"MouthForm":0.37,"MouthX":0.29},
+  "微愠": {"EyeLOpen":0.71,"EyeROpen":0.71,"BrowLY":-0.48,"BrowRY":-0.42,"CheekPuff":0.55,"MouthForm":-0.72},
+  "单眼招呼": {"EyeLOpen":0,"EyeROpen":0.94,"EyeLSmile":1,"BrowRY":0.25,"MouthForm":0.53},
+  "弯眼笑": {"EyeLOpen":0,"EyeROpen":0,"EyeLSmile":1,"EyeRSmile":1,"MouthForm":0.72,"MouthOpenY":0.34}
+}

@@ -1,0 +1,23 @@
+group,inputs (id/type/weight/reflect),output,vertex,scale,radius,mobility,delay,acceleration
+PhysicsHairBack,ParamAngleX/X/48.0/0 ParamAngleZ/Angle/30.0/0 ParamBodyAngleX/X/16.0/0 ParamBodyAngleZ/Angle/6.0/0,ParamHairBack,1,1.22,15.0,0.88,0.8,1.5
+PhysicsHairFront,ParamAngleX/X/48.0/0 ParamAngleZ/Angle/30.0/0 ParamBodyAngleX/X/16.0/0 ParamBodyAngleZ/Angle/6.0/0,ParamHairFront,1,1.09,7.9,0.77,1.45,0.8
+PhysicsEyeJelly,ParamEyeLOpen/X/50.0/0 ParamEyeROpen/X/50.0/0,ParamEyeBallForm,2,0.48,6.8,0.63,0.88,1.35
+Phys_Ornaments,ParamAngleX/X/48.0/1 ParamBodyAngleX/X/18.0/1 ParamAngleZ/Angle/34.0/0,ParamOrnamentSwing,1,1.36,13.0,0.79,0.81,1.48
+Phys_JointPlanned_71e177531d26b859,ParamAngleX/X/43.0/0 ParamAngleZ/Angle/32.0/0 ParamBodyAngleX/X/17.0/0 ParamBodyAngleZ/Angle/8.0/0,ParamPlanned_71e177531d26b859,1,1.94,20.0,0.84,0.72,1.34
+Phys_JointPlanned_71e177531d26b859,ParamAngleX/X/43.0/0 ParamAngleZ/Angle/32.0/0 ParamBodyAngleX/X/17.0/0 ParamBodyAngleZ/Angle/8.0/0,ParamPlanned_71e177531d26b859Tail,2,1.7654,26.0,0.9,0.61,1.16
+Phys_JointPlanned_d77dfff40aae4eb3,ParamAngleX/X/43.0/0 ParamAngleZ/Angle/32.0/0 ParamBodyAngleX/X/17.0/0 ParamBodyAngleZ/Angle/8.0/0,ParamPlanned_d77dfff40aae4eb3,1,1.88,20.0,0.84,0.75,1.34
+Phys_JointPlanned_d77dfff40aae4eb3,ParamAngleX/X/43.0/0 ParamAngleZ/Angle/32.0/0 ParamBodyAngleX/X/17.0/0 ParamBodyAngleZ/Angle/8.0/0,ParamPlanned_d77dfff40aae4eb3Tail,2,1.7108,26.0,0.9,0.64,1.16
+Phys_JointPlanned_3155892b0b9c9eff,ParamAngleX/X/43.0/1 ParamAngleZ/Angle/32.0/0 ParamBodyAngleX/X/17.0/1 ParamBodyAngleZ/Angle/8.0/0,ParamPlanned_3155892b0b9c9eff,1,1.69,17.0,0.82,0.79,1.45
+Phys_JointPlanned_3155892b0b9c9eff,ParamAngleX/X/43.0/1 ParamAngleZ/Angle/32.0/0 ParamBodyAngleX/X/17.0/1 ParamBodyAngleZ/Angle/8.0/0,ParamPlanned_3155892b0b9c9effTail,2,1.8083,23.0,0.87,0.68,1.2
+Phys_JointPlanned_44ec6a4452571395,ParamAngleX/X/43.0/1 ParamAngleZ/Angle/32.0/0 ParamBodyAngleX/X/17.0/1 ParamBodyAngleZ/Angle/8.0/0,ParamPlanned_44ec6a4452571395,1,1.73,18.0,0.82,0.75,1.45
+Phys_JointPlanned_44ec6a4452571395,ParamAngleX/X/43.0/1 ParamAngleZ/Angle/32.0/0 ParamBodyAngleX/X/17.0/1 ParamBodyAngleZ/Angle/8.0/0,ParamPlanned_44ec6a4452571395Tail,2,1.8511,24.0,0.87,0.64,1.2
+Phys_JointPlanned_d0944f685c15c47e,ParamAngleX/X/43.0/1 ParamAngleZ/Angle/32.0/0 ParamBodyAngleX/X/17.0/1 ParamBodyAngleZ/Angle/8.0/0,ParamPlanned_d0944f685c15c47e,1,1.49,17.0,0.84,0.79,1.31
+Phys_JointPlanned_af0c2298bbcc9ca8,ParamAngleX/X/43.0/1 ParamAngleZ/Angle/32.0/0 ParamBodyAngleX/X/17.0/1 ParamBodyAngleZ/Angle/8.0/0,ParamPlanned_af0c2298bbcc9ca8,1,1.42,14.0,0.79,0.9,1.48
+Phys_JointPlanned_a117e03c2ff21df8,ParamAngleX/X/43.0/1 ParamAngleZ/Angle/32.0/0 ParamBodyAngleX/X/17.0/1 ParamBodyAngleZ/Angle/8.0/0,ParamPlanned_a117e03c2ff21df8,1,1.42,12.0,0.79,0.97,1.48
+Phys_JointPlanned_18d609cf6c2a4867,ParamAngleX/X/43.0/1 ParamAngleZ/Angle/32.0/0 ParamBodyAngleX/X/17.0/1 ParamBodyAngleZ/Angle/8.0/0,ParamPlanned_18d609cf6c2a4867,1,1.42,14.0,0.79,0.97,1.48
+PhysFringeLift,ParamAngleY/X/72.0/0 ParamBodyAngleY/X/28.0/0,ParamFringeLift,1,1.11,11.3,0.86,0.93,1.24
+PhysSideLiftL,ParamAngleY/X/72.0/0 ParamBodyAngleY/X/28.0/0,ParamSideLiftL,1,1.14,16.7,0.875,0.77,1.22
+PhysSideLiftR,ParamAngleY/X/72.0/0 ParamBodyAngleY/X/28.0/0,ParamSideLiftR,1,1.14,17.5,0.875,0.74,1.22
+PhysRearLift,ParamAngleY/X/72.0/0 ParamBodyAngleY/X/28.0/0,ParamRearLift,1,1.19,20.0,0.9,0.74,1.18
+PhysTuftLift,ParamAngleY/X/72.0/0 ParamBodyAngleY/X/28.0/0,ParamTuftLift,1,1.12,13.0,0.83,0.86,1.38
+PhysFrillLift,ParamAngleY/X/72.0/0 ParamBodyAngleY/X/28.0/0,ParamFrillLift,1,0.98,8.5,0.7,1.02,1.52
